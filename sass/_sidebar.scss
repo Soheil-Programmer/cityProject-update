@@ -1,0 +1,22 @@
+aside {
+  width: 30%;
+  height: $height;
+  background-color: theme-color(bg-sidebar);
+
+  ul {
+    list-style: none;
+    li {
+      margin-top: 7px;
+
+      a {
+        color: theme-color(text);
+
+        @include transition(all);
+
+        &:hover {
+          color: color-shade(theme-color(bg), 5%);
+        }
+      }
+    }
+  }
+}

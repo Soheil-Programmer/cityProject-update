@@ -1,0 +1,33 @@
+@media (max-width: 600px) {
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  aside,
+  section {
+    width: 100% !important;
+  }
+
+  aside {
+    text-align: center;
+  }
+
+  main {
+    flex-direction: column;
+  }
+
+  aside,
+  section {
+    width: 100%;
+  }
+
+  aside ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    padding: 0;
+  }
+}
